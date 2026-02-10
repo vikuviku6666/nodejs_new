@@ -1,0 +1,9 @@
+var _ = require('underscore');
+
+// Core module
+// File or folder
+// Third pary module or node_modules
+
+const result = _.contains(['vin', 'chin'], 'chin');
+
+console.log(result);
