@@ -7,3 +7,4 @@ var _ = require('underscore');
 const result = _.contains(['vin', 'chin'], 'chin');
 
 console.log(result);
+// Major.Minor.Patch "^9.2.0", sementic versioning
